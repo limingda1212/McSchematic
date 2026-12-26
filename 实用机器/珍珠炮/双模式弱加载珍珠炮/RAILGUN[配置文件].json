@@ -1,0 +1,50 @@
+{
+  "Version": "2.7",
+  "NorthEastTNT": {
+    "X": 0.7599999904632568,
+    "Y": 163.5,
+    "Z": -0.49000000953674316
+  },
+  "NorthWestTNT": {
+    "X": -0.7599999904632568,
+    "Y": 163.5,
+    "Z": -0.49000000953674316
+  },
+  "SouthEastTNT": {
+    "X": 0.7599999904632568,
+    "Y": 163.5,
+    "Z": 0.7599999904632568
+  },
+  "SouthWestTNT": {
+    "X": -0.7599999904632568,
+    "Y": 163.5,
+    "Z": 0.7599999904632568
+  },
+  "Destination": {
+    "X": 0,
+    "Y": 0,
+    "Z": 0
+  },
+  "Offset": {
+    "X": 0,
+    "Z": 0.13500000000000512
+  },
+  "Pearl": {
+    "Position": {
+      "X": 0,
+      "Y": 163.34875,
+      "Z": 0
+    },
+    "Motion": {
+      "X": 0,
+      "Y": 0.371773,
+      "Z": 0
+    }
+  },
+  "RedTNT": 0,
+  "BlueTNT": 0,
+  "MaxTNT": 207960,
+  "Direction": "North",
+  "DefaultRedTNTDirection": "NorthWest",
+  "DefaultBlueTNTDirection": "SouthEast"
+}
